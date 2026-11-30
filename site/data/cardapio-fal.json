@@ -1,7 +1,7 @@
 {
   "campus": "fal",
   "campus_name": "Fazenda Água Limpa (FAL)",
-  "generated_at": "2026-11-23T00:37:02-03:00",
+  "generated_at": "2026-11-30T01:02:26-03:00",
   "meals_order": [
     "cafe",
     "almoco",
@@ -14,16 +14,16 @@
   },
   "sources": [
     {
-      "file": "fal-Fazenda-Agua-Limpa-Semana-02-23-11-a-29-11.pdf",
-      "url": "https://ru.unb.br/wp-content/uploads/2026/11/Fazenda-Agua-Limpa-Semana-02-23-11-a-29-11.pdf"
+      "file": "fal-Fazenda-Agua-Limpa-Semana-03-30-11-a-06-12.pdf",
+      "url": "https://ru.unb.br/wp-content/uploads/2026/11/Fazenda-Agua-Limpa-Semana-03-30-11-a-06-12.pdf"
     }
   ],
   "days": {
-    "2026-11-23": {
+    "2026-11-30": {
       "cafe": [
         {
           "label": "Bebidas",
-          "value": "Leite integral ou Bebida de soja / Café ou chá"
+          "value": "Leite integral ou Bebida de soja / Café OU Chá"
         },
         {
           "label": "Panificação",
@@ -35,7 +35,7 @@
         },
         {
           "label": "Complemento Padrão",
-          "value": "Salsicha ao molho"
+          "value": "Carne desfiada"
         },
         {
           "label": "Complemento Ovolactovegetariano",
@@ -43,123 +43,45 @@
         },
         {
           "label": "Complemento Vegetariano Estrito",
-          "value": "Pasta de ervilha com hortelã"
+          "value": "Homus de grão de bico"
         },
         {
           "label": "Fruta",
-          "value": "Banana"
+          "value": "Abacaxi"
         }
       ],
       "almoco": [
         {
           "label": "Salada 1",
-          "value": "Alface crespa"
+          "value": "Alface lisa com agrião"
         },
         {
           "label": "Salada 2",
-          "value": "Tomate"
+          "value": "Picles de cebola"
         },
         {
           "label": "Molho para Salada",
-          "value": "Salsa"
+          "value": "Ácido"
         },
         {
           "label": "Prato Principal Padrão",
-          "value": "Silveirinha de carne"
+          "value": "Frango assado com manjericão"
         },
         {
           "label": "Prato Principal Ovolactovegetariano",
-          "value": "Bolinho de lentilha gratinado"
+          "value": "Quiche de legumes e lentilha gratinada"
         },
         {
           "label": "Prato Principal Vegetariano Estrito",
-          "value": "Silveirinha de soja"
+          "value": "Refogado de lentilha, couve-flor e brócolis"
         },
         {
           "label": "Guarnição",
-          "value": "Macarrão temperado"
+          "value": "Jardineira verde (chuchu e abobrinha)"
         },
         {
           "label": "Acompanhamentos",
-          "value": "Arroz branco e integral Feijão carioca"
-        },
-        {
-          "label": "Sobremesa",
-          "value": "Maçã"
-        },
-        {
-          "label": "Bebida (Refresco de)",
-          "value": "Guaraná"
-        }
-      ]
-    },
-    "2026-11-24": {
-      "cafe": [
-        {
-          "label": "Bebidas",
-          "value": "Leite integral ou Bebida de soja / Café ou chá"
-        },
-        {
-          "label": "Panificação",
-          "value": "Pão francês ou Pão careca"
-        },
-        {
-          "label": "Opção Extra",
-          "value": "Canjica"
-        },
-        {
-          "label": "Gordura",
-          "value": "Manteiga ou creme vegetal"
-        },
-        {
-          "label": "Complemento Padrão",
-          "value": "Ovos mexidos"
-        },
-        {
-          "label": "Complemento Ovolactovegetariano",
-          "value": "Queijo minas"
-        },
-        {
-          "label": "Complemento Vegetariano Estrito",
-          "value": "Bolonhesa de soja"
-        },
-        {
-          "label": "Fruta",
-          "value": "Melancia"
-        }
-      ],
-      "almoco": [
-        {
-          "label": "Salada 1",
-          "value": "Mix de folhas"
-        },
-        {
-          "label": "Salada 2",
-          "value": "Picles de beterraba"
-        },
-        {
-          "label": "Molho para Salada",
-          "value": "Manjericão"
-        },
-        {
-          "label": "Prato Principal Padrão",
-          "value": "Frango assado"
-        },
-        {
-          "label": "Prato Principal Ovolactovegetariano",
-          "value": "Croquete de soja com queijo"
-        },
-        {
-          "label": "Prato Principal Vegetariano Estrito",
-          "value": "Grão de bico à indiana"
-        },
-        {
-          "label": "Guarnição",
-          "value": "Cenoura cozida com salsinha"
-        },
-        {
-          "label": "Acompanhamentos",
-          "value": "Arroz branco e integral Feijão preto"
+          "value": "Arroz branco e integral / Feijão preto"
         },
         {
           "label": "Sobremesa",
@@ -167,19 +89,23 @@
         },
         {
           "label": "Bebida (Refresco de)",
-          "value": "Laranja"
+          "value": "Morango"
         }
       ]
     },
-    "2026-11-25": {
+    "2026-12-01": {
       "cafe": [
         {
           "label": "Bebidas",
-          "value": "Leite integral ou Bebida de soja / Café ou chá"
+          "value": "Leite integral ou Bebida de soja / Café OU Chá"
         },
         {
           "label": "Panificação",
-          "value": "Pão francês ou Pão careca ou Pão integral"
+          "value": "Pão francês ou Pão careca"
+        },
+        {
+          "label": "Opção Extra",
+          "value": "Pão de queijo"
         },
         {
           "label": "Gordura",
@@ -191,45 +117,45 @@
         },
         {
           "label": "Complemento Ovolactovegetariano",
-          "value": "Creme de ricota com azeitonas"
+          "value": "Queijo minas"
         },
         {
           "label": "Complemento Vegetariano Estrito",
-          "value": "Caponata de berinjela"
+          "value": "Pasta de amendoim"
         },
         {
           "label": "Fruta",
-          "value": "Maçã"
+          "value": "Melancia"
         }
       ],
       "almoco": [
         {
           "label": "Salada 1",
-          "value": "Acelga"
+          "value": "Alface com chicória"
         },
         {
           "label": "Salada 2",
-          "value": "Rabanete"
+          "value": "Abobrinha cozida com orégano"
         },
         {
           "label": "Molho para Salada",
-          "value": "Chimichurri"
+          "value": "Chipotle / Limão"
         },
         {
           "label": "Prato Principal Padrão",
-          "value": "Lasanha à bolonhesa"
+          "value": "Suíno ao molho de bacon"
         },
         {
           "label": "Prato Principal Ovolactovegetariano",
-          "value": "Isca de soja ao sugo gratinada"
+          "value": "Ovos assados ao sugo"
         },
         {
           "label": "Prato Principal Vegetariano Estrito",
-          "value": "Tomate recheado com homus de ervilha"
+          "value": "Berinjela recheada com homus de grão de bico"
         },
         {
           "label": "Guarnição",
-          "value": "Chuchu com vagem"
+          "value": "Cenoura refogada com salsinha"
         },
         {
           "label": "Acompanhamentos",
@@ -237,7 +163,7 @@
         },
         {
           "label": "Sobremesa",
-          "value": "Laranja"
+          "value": "Maçã"
         },
         {
           "label": "Bebida (Refresco de)",
@@ -245,11 +171,11 @@
         }
       ]
     },
-    "2026-11-26": {
+    "2026-12-02": {
       "cafe": [
         {
           "label": "Bebidas",
-          "value": "Leite integral ou Bebida de soja / Café ou chá"
+          "value": "Leite integral ou Bebida de soja / Café OU Chá"
         },
         {
           "label": "Panificação",
@@ -261,49 +187,49 @@
         },
         {
           "label": "Complemento Padrão",
-          "value": "Carne bovina moída"
+          "value": "Ovos mexidos"
         },
         {
           "label": "Complemento Ovolactovegetariano",
-          "value": "Queijo muçarela"
+          "value": "Pasta de ricota"
         },
         {
           "label": "Complemento Vegetariano Estrito",
-          "value": "Requeijão de ervas"
+          "value": "Caponata de berinjela"
         },
         {
           "label": "Fruta",
-          "value": "Mamão"
+          "value": "Melão"
         }
       ],
       "almoco": [
         {
           "label": "Salada 1",
-          "value": "Repolho roxo"
+          "value": "Mix de folhas"
         },
         {
           "label": "Salada 2",
-          "value": "Antepasto de abobrinha"
+          "value": "Abóbora ralada"
         },
         {
           "label": "Molho para Salada",
-          "value": "Ácido"
+          "value": "Salsa"
         },
         {
           "label": "Prato Principal Padrão",
-          "value": "Cubos de frango ao molho sugo"
+          "value": "Strogonoff de frango"
         },
         {
           "label": "Prato Principal Ovolactovegetariano",
-          "value": "Risoto de espinafre"
+          "value": "Iscas de soja ao sugo gratinadas"
         },
         {
           "label": "Prato Principal Vegetariano Estrito",
-          "value": "Charuto de couve com PTS"
+          "value": "Polpetone de quinoa"
         },
         {
           "label": "Guarnição",
-          "value": "Mix de batatas"
+          "value": "Batata sauté"
         },
         {
           "label": "Acompanhamentos",
@@ -311,7 +237,7 @@
         },
         {
           "label": "Sobremesa",
-          "value": "Melão"
+          "value": "Mexerica"
         },
         {
           "label": "Bebida (Refresco de)",
@@ -319,19 +245,15 @@
         }
       ]
     },
-    "2026-11-27": {
+    "2026-12-03": {
       "cafe": [
         {
           "label": "Bebidas",
-          "value": "Leite integral ou Bebida de soja / Café ou chá"
+          "value": "Leite integral ou Bebida de soja / Café OU Chá"
         },
         {
           "label": "Panificação",
-          "value": "Pão francês ou Pão careca"
-        },
-        {
-          "label": "Opção Extra",
-          "value": "Broa de milho"
+          "value": "Pão francês ou Pão careca ou Pão integral"
         },
         {
           "label": "Gordura",
@@ -339,49 +261,49 @@
         },
         {
           "label": "Complemento Padrão",
-          "value": "Queijo minas"
+          "value": "Patê de frango"
         },
         {
           "label": "Complemento Ovolactovegetariano",
-          "value": "Ricota temperada"
+          "value": "Ovos mexidos"
         },
         {
           "label": "Complemento Vegetariano Estrito",
-          "value": "Amendotela"
+          "value": "Homus de abóbora"
         },
         {
           "label": "Fruta",
-          "value": "Salada de frutas"
+          "value": "Maçã"
         }
       ],
       "almoco": [
         {
           "label": "Salada 1",
-          "value": "Alface com agrião"
+          "value": "Acelga temperada"
         },
         {
           "label": "Salada 2",
-          "value": "Tomate, cebola e pimentão em cubos"
+          "value": "Sunomono de rabanete"
         },
         {
           "label": "Molho para Salada",
-          "value": "Hortelã / Limão"
+          "value": "Ácido"
         },
         {
           "label": "Prato Principal Padrão",
-          "value": "Peixe ao molho bechamel gratinado"
+          "value": "Carne de sol"
         },
         {
           "label": "Prato Principal Ovolactovegetariano",
-          "value": "Ovos assados ao sugo"
+          "value": "Risoto de brócolis com couve e queijo"
         },
         {
           "label": "Prato Principal Vegetariano Estrito",
-          "value": "Guisado de grãos de soja"
+          "value": "Almôndega de soja ao sugo"
         },
         {
           "label": "Guarnição",
-          "value": "Abóbora assada"
+          "value": "Mandioca cozida"
         },
         {
           "label": "Acompanhamentos",
@@ -393,7 +315,85 @@
         },
         {
           "label": "Bebida (Refresco de)",
-          "value": "Maracujá"
+          "value": "Limão"
+        }
+      ]
+    },
+    "2026-12-04": {
+      "cafe": [
+        {
+          "label": "Bebidas",
+          "value": "Leite integral ou Bebida de soja / Café OU Chá"
+        },
+        {
+          "label": "Panificação",
+          "value": "Pão francês ou Pão careca"
+        },
+        {
+          "label": "Opção Extra",
+          "value": "Bolo"
+        },
+        {
+          "label": "Gordura",
+          "value": "Manteiga ou creme vegetal"
+        },
+        {
+          "label": "Complemento Padrão",
+          "value": "Iogurte natural"
+        },
+        {
+          "label": "Complemento Ovolactovegetariano",
+          "value": "Queijo minas"
+        },
+        {
+          "label": "Complemento Vegetariano Estrito",
+          "value": "Geleia rústica de abacaxi e chia"
+        },
+        {
+          "label": "Fruta",
+          "value": "Banana"
+        }
+      ],
+      "almoco": [
+        {
+          "label": "Salada 1",
+          "value": "Couve-manteiga"
+        },
+        {
+          "label": "Salada 2",
+          "value": "Beterraba ralada"
+        },
+        {
+          "label": "Molho para Salada",
+          "value": "Vinagrete"
+        },
+        {
+          "label": "Prato Principal Padrão",
+          "value": "Feijoada"
+        },
+        {
+          "label": "Prato Principal Ovolactovegetariano",
+          "value": "Omelete de cebola ao forno com queijo gratinada"
+        },
+        {
+          "label": "Prato Principal Vegetariano Estrito",
+          "value": "Feijoada vegetariana"
+        },
+        {
+          "label": "Guarnição",
+          "value": "Farofa crocante"
+        },
+        {
+          "label": "Acompanhamentos",
+          "value": "Arroz branco e integral / Feijão preto"
+        },
+        {
+          "label": "Sobremesa",
+          "value": "Laranja"
+        },
+        {
+          "label": "Bebida (Refresco de)",
+          "value": "Uva"
         }
       ]
     }
