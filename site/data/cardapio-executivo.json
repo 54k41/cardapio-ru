@@ -1,7 +1,7 @@
 {
   "campus": "executivo",
   "campus_name": "Restaurante Executivo",
-  "generated_at": "2026-11-30T18:50:07-03:00",
+  "generated_at": "2026-12-02T03:24:31-03:00",
   "meals_order": [
     "principal"
   ],
@@ -10,8 +10,8 @@
   },
   "sources": [
     {
-      "file": "executivo-SEMANA-03-30-11-A-4-12.pptx.pdf",
-      "url": "https://ru.unb.br/wp-content/uploads/2026/11/SEMANA-03-30-11-A-4-12.pptx.pdf"
+      "file": "executivo-SEMANA-03-30-11-A-4-12.pdf",
+      "url": "https://ru.unb.br/wp-content/uploads/2026/12/SEMANA-03-30-11-A-4-12.pdf"
     }
   ],
   "days": {
@@ -255,7 +255,7 @@
         },
         {
           "label": "Sobremesa 3",
-          "value": "Pavê de Limão Siciano"
+          "value": "Mousse de Limão Siciliano"
         },
         {
           "label": "Sobremesa 4",
