@@ -8,3 +8,8 @@ data/samples/
 
 # link local com o projeto do Vercel (contém orgId/projectId)
 .vercel/
+
+# Artefatos de ferramenta (regeneraveis)
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
