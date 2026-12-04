@@ -1,7 +1,7 @@
 {
   "campus": "darcy",
   "campus_name": "Darcy Ribeiro",
-  "generated_at": "2026-11-30T18:50:02-03:00",
+  "generated_at": "2026-12-04T14:34:15-03:00",
   "meals_order": [
     "cafe",
     "almoco",
@@ -14,8 +14,8 @@
   },
   "sources": [
     {
-      "file": "darcy-Darcy-Ribeiro-Semana-03-30-11-a-06-12-1.pdf",
-      "url": "https://ru.unb.br/wp-content/uploads/2026/11/Darcy-Ribeiro-Semana-03-30-11-a-06-12-1.pdf"
+      "file": "darcy-Darcy-Ribeiro-Semana-03-30-11-a-06-12.pdf",
+      "url": "https://ru.unb.br/wp-content/uploads/2026/12/Darcy-Ribeiro-Semana-03-30-11-a-06-12.pdf"
     }
   ],
   "days": {
@@ -115,7 +115,7 @@
         },
         {
           "label": "Prato Principal Vegetariano Estrito",
-          "value": "Tomate recheado com soja"
+          "value": "Tomate recheado com soja / 450"
         },
         {
           "label": "Sopa",
@@ -595,7 +595,7 @@
         },
         {
           "label": "Prato Principal Padrão",
-          "value": "Hambúrguer gratinado"
+          "value": "Silveirinha de carne"
         },
         {
           "label": "Prato Principal Ovolactovegetariano",
